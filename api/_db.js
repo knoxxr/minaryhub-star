@@ -2,8 +2,8 @@
 // 테이블은 직접 접근이 막혀 있고, mh_track / mh_stats 두 함수만 호출할 수 있습니다.
 const URL_ = 'https://wdlqoibkniqjtmaxclua.supabase.co';
 const KEY = process.env.SUPABASE_KEY || 'sb_publishable_gTyvcs77L4u4dPxa0XJ9hg_ukX5pqfF';
-// 사이트 주소(GitHub Pages 기본 주소 + 사용자 도메인). SITE_ORIGINS 환경 변수(쉼표 구분)로 바꿀 수 있습니다.
-const SITES = (process.env.SITE_ORIGINS || 'https://minaryhub.github.io,https://kimserv.com,https://www.kimserv.com').split(',').map((s) => s.trim());
+// 사이트 주소(대표 도메인 + www + GitHub Pages 기본 주소). SITE_ORIGINS 환경 변수(쉼표 구분)로 바꿀 수 있습니다.
+const SITES = (process.env.SITE_ORIGINS || 'https://minary.studio,https://www.minary.studio,https://minaryhub.github.io').split(',').map((s) => s.trim());
 exports.SITES = SITES;
 
 exports.rpc = async (fn, args) => {
